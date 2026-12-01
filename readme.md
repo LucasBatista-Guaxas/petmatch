@@ -41,8 +41,8 @@ Também existem páginas individuais para apresentar os demais animais cadastrad
 
 # 6. Links do projeto
 
-- Protótipo no Figma: [INSERIR LINK DO FIGMA]
-- Vídeo de apresentação: [INSERIR LINK DO YOUTUBE]
+- Protótipo no Figma: 
+- Vídeo de apresentação: 
 
 # 7. Observações
 
